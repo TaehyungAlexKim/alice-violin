@@ -1,11 +1,11 @@
 # Violin Lessons — 프로젝트 작업 환경 (violin-lessons)
 
-비기술자(바이올린 선생님)를 위한 **모바일 랜딩 페이지 + 4×6 QR 미니 포스터**. "생활코딩" 수준 — **자체 호스팅 없이 무료/저유지보수**로 구성. 가장 단순하게 필요한 것만. (관련 가치관: nas-admin 메모리 `values-appropriate-tech`.)
+비기술자(바이올린 선생님)를 위한 **모바일 랜딩 페이지 + 4×6 QR 미니 포스터**. "생활코딩" 수준 — **자체 호스팅 없이 무료/저유지보수**로 구성. 가장 단순하게 필요한 것만.
 
 > **새 세션(Claude)에게**: 이 파일이 워크스페이스 열 때 자동 로드됩니다. 아래가 출처(source of truth). 사용자에게 보여줄 안내 문서는 `README.md`, 이 파일은 어시스턴트용 컨텍스트.
 
 ## 무엇 / 누구
-- 선생님: **Ja Young (Alice) Jeon** — 바이올린 1:1 레슨 (Vancouver). 공개 연락처: `jjyvn@hotmail.com` / `604 505 4908`.
+- 선생님: **Ja Young (Alice) Jeon** — 바이올린 1:1 레슨 (Vancouver). 연락처는 이 PUBLIC repo의 문서에 적지 않는다(페이지의 연락처 링크 참고).
 - 사용자(나)가 기술 담당. 선생님은 가입·API·대시보드 일절 못/안 함 → **선생님 무관여**가 설계 1원칙.
 
 ## 라이브 / 배포
@@ -15,7 +15,7 @@
 | QR 인코딩 | https://taehyungalexkim.github.io/alice-violin/?ref=poster |
 | GitHub repo | `TaehyungAlexKim/alice-violin` (**PUBLIC**, 이 폴더) |
 | 호스팅 | GitHub Pages (main / root). **배포 = `git push`** → 1~2분 뒤 반영 |
-| 커밋 트레일러 | `Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>` |
+| 커밋 트레일러 | `Co-Authored-By: Claude <현재 세션 모델> <noreply@anthropic.com>` |
 
 ⚠️ **이 repo는 PUBLIC** — 비밀값 절대 커밋 금지. (nas-admin(private)과 별개 repo, 섞지 말 것.)
 

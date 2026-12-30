@@ -1,13 +1,13 @@
 # Violin Lessons — landing page (Alice Jeon)
 
 포스터 QR이 가리킬 모바일 친화형 한 페이지. 정적 사이트(HTML 1장) → **GitHub Pages** 무료 호스팅.
-연락 폼은 **Formsubmit.co**(가입·키 없는 무료 폼 백엔드)가 받아서 `jjyvn@hotmail.com` 으로 전달.
+연락 폼은 **Formsubmit.co**(가입·키 없는 무료 폼 백엔드)가 받아서 선생님 이메일로 전달.
 
 ## 파일
 - `index.html` — 페이지 전체(스타일·스크립트 포함, 외부 의존성은 Google Fonts뿐)
 
 ## 폼 활성화 (가입·키·대시보드 전부 없음)
-폼은 이미 `https://formsubmit.co/ajax/jjyvn@hotmail.com` 으로 보내도록 설정돼 있음. 따로 넣을 키 없음.
+폼은 이미 선생님 이메일로 연결된 Formsubmit 별칭으로 보내도록 설정돼 있음. 따로 넣을 키 없음.
 
 1. **배포 후** 페이지에서 폼을 한 번 제출(테스트로 아무거나).
 2. 그러면 Formsubmit이 **선생님 hotmail로 "Activate Form" 확인 메일 1통**을 보냄.
